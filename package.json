@@ -2,7 +2,6 @@
   "name": "student-portal",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://pugalabishek1042006bcs27-netizen.github.io/CS-Debugging-Forum/",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
